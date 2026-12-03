@@ -32,12 +32,22 @@ All browser tools process files locally for maximum speed and privacy, while hos
 
 ## Resources & Links
 
-* **Website**: [https://photo2url.com](https://photo2url.com/)
-* **API & Examples**: [`photo2url/photo2url-api`](https://github.com)
-* **Support**: photo2url.team@gmail.com
+---
 
-[![Website](https://shields.io)](https://photo2url.com/)
-[![X (Twitter)](https://shields.io)](https://x.com)
-[![Dev.to](https://shields.io)](https://dev.to)
-[![Bluesky](https://shields.io)](https://bsky.app)
-[![YouTube](https://shields.io)](https://youtube.com)
+## 🔗 Resources & Links
+
+* **🌐 Website** — [https://photo2url.com](https://photo2url.com/)
+* **⚙️ API & Examples** — [`photo2url/photo2url-api`](https://github.com)
+* **💬 Support** — photo2url.team@gmail.com
+
+## 📱 Social & Community
+
+* [![Website](https://shields.io)](https://photo2url.com/)
+* [![X (Twitter)](https://shields.io)](https://x.com)
+* [![Dev.to](https://shields.io)](https://dev.to)
+* [![Bluesky](https://shields.io)](https://bsky.app)
+* [![YouTube](https://shields.io)](https://youtube.com)
+
+---
+
+> © 2026 **photo2url**. All rights reserved.
